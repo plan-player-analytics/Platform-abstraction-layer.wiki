@@ -6,7 +6,7 @@ This guide has been written while migrating Plan. The features are listed from m
 
 ## Architecture change: no more extend
 
-- Replace `extends `<Platform>Plugin` with platform specific plugin class
+- Replace `extends <Platform>Plugin` with platform specific plugin class
 - Create a new PlatformAbstractionLayer
 - Remove or create instances of in-use protected variables inside the plugin class (eg logger). `PluginLogger logger = abstractionLayer.getPluginLogger();`
 
@@ -67,7 +67,7 @@ You can replace the usages with `org.apache.lang3.StringUtils` in most cases, fe
 
 ### ArrayUtil
 
-You can replace usages of arrays with `List` and use the standard library methods for appending and removing elements.
+You can replace usages of arrays with `List` and `Stream.concat(Arrays.stream(array1), Arrays.stream(array2)).toArray(Type[]::new)`
 
 ### EjectingQueue
 
