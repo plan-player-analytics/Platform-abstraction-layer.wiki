@@ -76,4 +76,4 @@ You can [copy the implementation from the file to a new file in your project](ht
 ## Utilities that have moved
 
 - `com.djrapitops.plugin.api.TimeAmount` has moved to `net.playeranalytics.plugin.scheduling.TimeAmount`
-- `com.djrapitops.plugin.api.utility.UUIDFetcher` has moved to `net.playeranalytics.plugin.scheduling.TimeAmount`
+- `com.djrapitops.plugin.api.utility.UUIDFetcher` has moved to `net.playeranalytics.plugin.player.UUIDFetcher`
